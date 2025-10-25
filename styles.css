@@ -1,0 +1,3 @@
+/* Mantener el footer al fondo del viewport */
+html, body { height: 100%; }
+.footer { margin-top: auto; }
